@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>CS6.302 SSD · Monsoon 2026</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="topnav" id="home">
+  <div class="topnav-inner">
+    <span class="brand">CS6.302</span>
+    <div class="navlinks">
+      <a href="#about">About</a>
+      <a href="#lecture">Hours</a>
+      <a href="#cpolicy">Policy</a>
+      <a href="#schedule">Lectures</a>
+      <a href="#lab">Lab</a>
+      <a href="#activity">Exams</a>
+      <a href="#staff">Staff</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <p class="prompt"><span class="prompt-user">root@serc-iiith</span><span class="prompt-sep">:~$</span> enroll <span class="prompt-arg">CS6.302</span><span class="cursor">▌</span></p>
+    <h1>Software System Development</h1>
+    <p class="hero-sub">Software Engineering Research Center &middot; IIIT Hyderabad</p>
+    <span class="term-badge">Monsoon 2026</span>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="card" id="about">
+    <h2><span class="tag">01</span> About</h2>
+    <p>Software System Development is a graduate-level course that equips students with a comprehensive understanding of the principles, tools, and practices involved in designing and building modern software systems. Emphasizing a systems-oriented perspective, the course explores foundational and contemporary topics including Operating Systems, Computer Networks, Software Engineering methodologies, and Database Systems (both relational and NoSQL).</p>
+    <p>Students will gain practical experience with industry-relevant tools and technologies such as Bash scripting, SQL, NoSQL databases, HTML, CSS, JavaScript, front-end frameworks, RESTful APIs, Python, and Flask. The course focuses on building scalable, maintainable, and secure software systems while fostering an appreciation for system integration, version control, development workflows, and deployment strategies.</p>
+    <p>Designed for students with a fundamental background in programming, this course bridges theory and practice, preparing them to contribute effectively to complex software development projects in both research and industry settings.</p>
+  </section>
+
+  <section class="card" id="lecture">
+    <h2><span class="tag">02</span> Lecture / Lab / Office Hours</h2>
+    <p>The lectures will be in-person and will be conducted by the Instructor. The lab sessions will be in-person and will be conducted by the Teaching Assistants. Lecture material (slides, notes, supplementary material) can be accessed from this website. Lecture and lab hours are below:</p>
+    <ul class="hours-list">
+      <li><span class="emoji">🏛</span> <strong>Lecture</strong> — 8:30&ndash;9:55 AM, Tuesdays &amp; Fridays &middot; Lecture Hall H-204</li>
+      <li><span class="emoji">💻</span> <strong>Lab / Tutorial</strong> — 2:00&ndash;5:00 PM, Friday &middot; Lecture Hall SH1</li>
+    </ul>
+    <p><strong>Office Hours:</strong> There are no fixed instructor office hours — the instructor is available for 15 minutes before and after every class for queries or concerns. You can also write directly to <a href="mailto:saianirudh.karre@iiit.ac.in">saianirudh.karre@iiit.ac.in</a>. TA office hours can be found <a href="#staff">here</a>.</p>
+  </section>
+
+  <section class="card" id="cpolicy">
+    <h2><span class="tag">03</span> Course Policy</h2>
+
+    <details class="policy" open>
+      <summary>Teaching and Learning Methodology</summary>
+      <p>This course is designed to help learners get the essence of the principles behind good software system development. Learners will be taught concepts by working on real-life problems, promoting deeper engagement, deeper understanding, and resembling true career situations.</p>
+    </details>
+
+    <details class="policy">
+      <summary>Academic Honesty</summary>
+      <p>If A helps B in a Task X → B doesn't get the opportunity to do Task X, B doesn't learn the skill to do Task X, and B becomes spoilt, dependent, and unfit for jobs requiring the skills of Task X. You may think it's okay to do it just once and not repeat it, but once a task is done this way, it gets wired into the brain as "okay," and unless there's a strong reason, it will repeat. If you want to help — help them learn!</p>
+    </details>
+
+    <details class="policy">
+      <summary>Zero Tolerance on Plagiarism</summary>
+      <p>This course requires students to submit assignments, participate in in-class activities, give mid and final exams, and work in groups on projects. Any form of cheating or plagiarism will result in a score of "0" for the relevant project, assignment, or exam. Egregious cases will result in a grade of "F" for the course.</p>
+    </details>
+
+    <details class="policy">
+      <summary>Absentee Policy</summary>
+      <p>You are expected to attend and participate in all lectures and lab sessions (graded or ungraded). If any quiz or activity is held during a session you're absent from, you'll be given a "0" for it. There are no make-up classes, quizzes, or activities. These rules exist to set clear expectations for participation and to help motivate learning, not to penalize.</p>
+    </details>
+
+    <details class="policy">
+      <summary>Miscellaneous Instructions</summary>
+      <p>Since this course is about building software systems, ensure you have a laptop with a decent configuration. Please make every effort to participate in in-class discussions, interact with the instructor during class, and interact with the TAs during labs. You're expected to attend class with your personal machine.</p>
+    </details>
+
+    <details class="policy">
+      <summary>Submission Deadlines</summary>
+      <p>With 100+ enrolled students, there will be <strong>no extensions</strong> for any graded task. It's your responsibility to submit on the prescribed deadline — please don't wait until the last minute. Last-minute Moodle issues will not be entertained. Instructors and TAs provide considerable time and grace periods for assignments and lab activities; follow the respective submission guidelines. If you can't submit a graded task due to health issues, a game, a conference, or a personal issue, please work with the Academic Office for an exemption.</p>
+    </details>
+
+    <details class="policy">
+      <summary>Grading Policy</summary>
+      <p>Once a grade for a deliverable (labs, assignments, quiz, exam, etc.) is released, students may request a re-evaluation, with appropriate reasons, up to a week after the grade is posted. After that, prior grades will not be discussed, even if the instructor or TAs were at fault. There is no makeup activity or lab under any circumstances unless prior permission is granted by the Academic Office. Late submissions require genuine medical documentation, coordinated with the Academic Office.</p>
+    </details>
+
+    <details class="policy">
+      <summary>Use of AI Tools</summary>
+      <p>Students are free to use AI tools like ChatGPT, Copilot, etc. for course assignments and activities — but please mention what tools were used and how, in the submission report. These tools can mislead or provide wrong solutions, so it's important to know the underlying concept before using them. Tools are enablers: today it's ChatGPT, tomorrow it'll be something else, but the concepts need to be clear to leverage whatever tool comes next. Use them wisely.</p>
+    </details>
+
+    <h3 class="subhead">Grading Distribution</h3>
+    <p class="fineprint">The course instructor reserves the right to make minor modifications to the distribution below based on course progress.</p>
+    <div class="table-scroll">
+      <table class="grid-table">
+        <thead>
+          <tr><th>Deliverable</th><th>Weightage</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Assignment (2)</td><td>20%</td></tr>
+          <tr><td>Lab &amp; Class Activities (5)</td><td>15%</td></tr>
+          <tr><td>Quiz (2)</td><td>20%</td></tr>
+          <tr><td>Mid (2) — Team Hackathon</td><td>20%</td></tr>
+          <tr><td>Final Exam — Hackathon</td><td>25%</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="card" id="schedule">
+    <h2><span class="tag">04</span> Lecture Schedule &amp; Content</h2>
+    <div class="table-scroll">
+      <table class="grid-table schedule-table">
+        <thead>
+          <tr><th>#</th><th>Date</th><th>Day</th><th>Lecture</th><th>Material</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td>31-Jul-26</td><td>Friday</td><td>Course Intro — Software System</td><td><a href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/serc-iiith/serc-iiith.github.io/main/CourseContent/CS6302_M26/SSD_Class1.pdf" target="_blank" rel="noopener">Slides</a></td></tr>
+          <tr><td>2</td><td>4-Aug-26</td><td>Tuesday</td><td>Structured Databases</td><td><a href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/serc-iiith/serc-iiith.github.io/main/CourseContent/CS6302_M26/StructuredData.pdf" target="_blank" rel="noopener">Slides</a> · <a href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/serc-iiith/serc-iiith.github.io/main/CourseContent/CS6302_M26/databases.sql" target="_blank" rel="noopener">Scripts</a> · <a href="https://tinted-rumba-8c6.notion.site/Structured-Databases-2456a6248bf6805f83e1cbf0a58761ec" target="_blank" rel="noopener">Notes</a></td></tr>
+          <tr><td>3</td><td>7-Aug-26</td><td>Friday</td><td>Scaling Databases</td><td><a href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/serc-iiith/serc-iiith.github.io/main/CourseContent/CS6302_M26/ScalingDatabases.pdf" target="_blank" rel="noopener">Slides</a> · <a href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/serc-iiith/serc-iiith.github.io/main/CourseContent/CS6302_M26/databases_2.sql" target="_blank" rel="noopener">Scripts</a> · <a href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/serc-iiith/serc-iiith.github.io/main/CourseContent/CS6302_M26/databases_3.sql" target="_blank" rel="noopener">More Scripts</a></td></tr>
+          <tr><td>4</td><td>11-Aug-26</td><td>Tuesday</td><td>Unstructured Databases</td><td><a href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/serc-iiith/serc-iiith.github.io/main/CourseContent/CS6302_M26/UnStructuredDatabases.pdf" target="_blank" rel="noopener">Slides</a> · <a href="https://tinted-rumba-8c6.notion.site/Unstructured-Databases-24b6a6248bf680679b36e76c33d301c4" target="_blank" rel="noopener">Notes</a> · <a href="https://raw.githubusercontent.com/serc-iiith/serc-iiith.github.io/refs/heads/main/CourseContent/CS6302_M26/mongo.txt" target="_blank" rel="noopener">Scripts</a></td></tr>
+          <tr><td>5</td><td>14-Aug-26</td><td>Friday</td><td>Data Architectures</td><td><a href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/serc-iiith/serc-iiith.github.io/main/CourseContent/CS6302_M26/DatabaseArchitectures.pdf" target="_blank" rel="noopener">Slides</a></td></tr>
+          <tr><td>6</td><td>18-Aug-26</td><td>Tuesday</td><td>Understanding WWW</td><td><a href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/serc-iiith/serc-iiith.github.io/main/CourseContent/CS6302_M26/www.pdf" target="_blank" rel="noopener">Slides</a> · <a href="https://tinted-rumba-8c6.notion.site/Web-Technology-2566a6248bf6800488d0c13a992502e4" target="_blank" rel="noopener">Notes</a> · <a href="https://raw.githubusercontent.com/serc-iiith/serc-iiith.github.io/refs/heads/main/CourseContent/CS6302_M26/samplehtml.html" target="_blank" rel="noopener">Sample Script</a></td></tr>
+          <tr><td>7</td><td>21-Aug-26</td><td>Friday</td><td>Navigating WWW</td><td><a href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/serc-iiith/serc-iiith.github.io/main/CourseContent/CS6302_M26/WebLanguages.pdf" target="_blank" rel="noopener">Slides</a> · <a href="https://github.com/serc-iiith/serc-iiith.github.io/blob/main/CourseContent/CS6302_M26/html.md" target="_blank" rel="noopener">Notes</a> · <a href="https://github.com/serc-iiith/serc-iiith.github.io/blob/main/CourseContent/CS6302_M26/css.md" target="_blank" rel="noopener">More Notes</a></td></tr>
+          <tr class="tbd"><td>8</td><td>28-Aug-26</td><td>Friday</td><td>Web</td><td>Slides · Notes</td></tr>
+          <tr class="tbd"><td>9</td><td>1-Sep-26</td><td>Tuesday</td><td>Web</td><td>Slides · Notes</td></tr>
+          <tr class="tbd"><td>10</td><td>3-Sep-26</td><td>Thursday</td><td>Web</td><td>Slides · Notes</td></tr>
+          <tr class="tbd"><td>11</td><td>8-Sep-26</td><td>Tuesday</td><td>Web</td><td>Slides · Notes</td></tr>
+          <tr class="tbd"><td>12</td><td>11-Sep-26</td><td>Friday</td><td>Web</td><td>Slides · Notes</td></tr>
+          <tr class="tbd"><td>13</td><td>15-Sep-26</td><td>Tuesday</td><td>Web</td><td>Slides · Notes</td></tr>
+          <tr class="tbd"><td>14</td><td>18-Sep-26</td><td>Friday</td><td>Web</td><td>Slides · Notes</td></tr>
+          <tr class="tbd"><td>15</td><td>25-Sep-26</td><td>Friday</td><td>System Design</td><td>Slides · Notes</td></tr>
+          <tr class="tbd"><td>16</td><td>29-Sep-26</td><td>Tuesday</td><td>System Design</td><td>Slides · Notes</td></tr>
+          <tr class="tbd"><td>17</td><td>1-Oct-26</td><td>Thursday</td><td>Shell</td><td>Slides · Notes</td></tr>
+          <tr class="tbd"><td>18</td><td>6-Oct-26</td><td>Tuesday</td><td>Shell</td><td>Slides · Notes</td></tr>
+          <tr class="tbd"><td>19</td><td>9-Oct-26</td><td>Friday</td><td>Python — 1</td><td>Slides · Notes</td></tr>
+          <tr class="tbd"><td>20</td><td>13-Oct-26</td><td>Tuesday</td><td>Python — 2</td><td>Slides · Notes</td></tr>
+          <tr class="tbd"><td>21</td><td>16-Oct-26</td><td>Friday</td><td>Python — 3</td><td>Slides · Notes</td></tr>
+          <tr class="tbd"><td>22</td><td>23-Oct-26</td><td>Friday</td><td>Python — 4</td><td>Slides · Notes</td></tr>
+          <tr class="tbd"><td>23</td><td>27-Oct-26</td><td>Tuesday</td><td>Python — 5</td><td>Slides · Notes</td></tr>
+          <tr class="tbd"><td>24</td><td>30-Oct-26</td><td>Friday</td><td>Python — 6</td><td>Slides · Notes</td></tr>
+          <tr class="tbd"><td>25</td><td>3-Nov-26</td><td>Tuesday</td><td>Python — 7</td><td>Slides · Notes</td></tr>
+          <tr class="tbd"><td>26</td><td>10-Nov-26</td><td>Tuesday</td><td>Python — 8</td><td>Slides · Notes</td></tr>
+          <tr class="tbd"><td>27</td><td>13-Nov-26</td><td>Friday</td><td>Python — 9</td><td>Slides · Notes</td></tr>
+          <tr class="tbd"><td>28</td><td>17-Nov-26</td><td>Tuesday</td><td>Python — 10</td><td>Slides · Notes</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="card" id="lab">
+    <h2><span class="tag">05</span> Lab Schedule &amp; Content</h2>
+    <div class="table-scroll">
+      <table class="grid-table">
+        <thead>
+          <tr><th>Lab #</th><th>Date</th><th>Day</th><th>Session</th><th>Material</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td>14-Aug-2026</td><td>Friday</td><td>git — version control</td><td><a href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/serc-iiith/serc-iiith.github.io/main/CourseContent/CS6302_M26/Labs/lab01/GitLab.pdf" target="_blank" rel="noopener">Slides</a> · <a href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/serc-iiith/serc-iiith.github.io/main/CourseContent/CS6302_M26/Labs/lab01/GitLabActivity.pdf" target="_blank" rel="noopener">Activity</a></td></tr>
+          <tr><td>2</td><td>21-Aug-2026</td><td>Friday</td><td>SQL — Stored Procedures &amp; Cursors</td><td><a href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/serc-iiith/serc-iiith.github.io/main/CourseContent/CS6302_M26/Labs/lab02/SP.pdf" target="_blank" rel="noopener">Slides</a> · <a href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/serc-iiith/serc-iiith.github.io/main/CourseContent/CS6302_M26/Labs/lab02/lab_activity_2.pdf" target="_blank" rel="noopener">Activity</a></td></tr>
+          <tr class="tbd"><td>3</td><td>TBA</td><td>TBA</td><td>TBA</td><td>Slides · Activity</td></tr>
+          <tr class="tbd"><td>4</td><td>TBA</td><td>TBA</td><td>TBA</td><td>Slides · Activity</td></tr>
+          <tr class="tbd"><td>5</td><td>TBA</td><td>TBA</td><td>TBA</td><td>Slides · Activity</td></tr>
+          <tr class="tbd"><td>6</td><td>TBA</td><td>TBA</td><td>TBA</td><td>Slides · Activity</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="card" id="activity">
+    <h2><span class="tag">06</span> Exams</h2>
+    <div class="table-scroll">
+      <table class="grid-table">
+        <thead>
+          <tr><th>#</th><th>Exam Type</th><th>Announcement</th><th>Submission Due</th><th>Material</th></tr>
+        </thead>
+        <tbody>
+          <tr class="tbd"><td>1</td><td>Assignment 1</td><td>TBA</td><td>TBA</td><td>TBA</td></tr>
+          <tr class="tbd"><td>2</td><td>Assignment 2</td><td>TBA</td><td>TBA</td><td>TBA</td></tr>
+          <tr class="tbd"><td>3</td><td>Quiz 1</td><td>TBA</td><td>TBA</td><td>TBA</td></tr>
+          <tr class="tbd"><td>4</td><td>Mid 1 Hackathon</td><td>TBA</td><td>TBA</td><td>TBA</td></tr>
+          <tr class="tbd"><td>5</td><td>Quiz 2</td><td>TBA</td><td>TBA</td><td>TBA</td></tr>
+          <tr class="tbd"><td>6</td><td>Mid 2 Hackathon</td><td>TBA</td><td>TBA</td><td>TBA</td></tr>
+          <tr><td>7</td><td>Activity 1</td><td>SQL Practice</td><td>7 Jul 2026</td><td><a href="https://courses.iiit.ac.in/mod/assign/view.php?id=69645" target="_blank" rel="noopener">Moodle</a></td></tr>
+          <tr><td>8</td><td>Activity 2</td><td>NoSQL Practice</td><td>18 Jul 2026</td><td><a href="https://courses.iiit.ac.in/mod/assign/view.php?id=70178" target="_blank" rel="noopener">Moodle</a></td></tr>
+          <tr class="tbd"><td>9</td><td>Activity 3</td><td>TBA</td><td>TBA</td><td>TBA</td></tr>
+          <tr class="tbd"><td>10</td><td>Final Exam</td><td>TBA</td><td>TBA</td><td>TBA</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="card" id="staff">
+    <h2><span class="tag">07</span> Staff</h2>
+    <div class="staff-grid">
+      <div class="staff-block">
+        <h3 class="subhead">Instructors</h3>
+        <ul class="staff-list">
+          <li><a href="https://sites.google.com/view/abhishek-singh/home" target="_blank" rel="noopener">Dr. Abhishek Singh</a></li>
+          <li><a href="https://sai11101989.github.io" target="_blank" rel="noopener">Dr. Sai Anirudh Karre</a></li>
+        </ul>
+      </div>
+      <div class="staff-block">
+        <h3 class="subhead">Teaching Assistants</h3>
+        <ul class="staff-list">
+          <li><a href="https://www.linkedin.com/in/gursahib-singh-18392736a/" target="_blank" rel="noopener">Gursahib Singh</a></li>
+          <li><a href="https://www.linkedin.com/in/kandagatla-akshith-4b9a5131b/" target="_blank" rel="noopener">Kandagatla Akshith</a></li>
+          <li><a href="https://www.linkedin.com/in/arushi-tandon-5139982a0/" target="_blank" rel="noopener">Arushi Tandon</a></li>
+          <li><a href="https://www.linkedin.com/in/rahulsaha99/" target="_blank" rel="noopener">Rahul Saha</a></li>
+          <li><a href="https://www.linkedin.com/in/hardik-chadha-876338266/" target="_blank" rel="noopener">Hardik Chadha</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="card links-card">
+    <h3 class="subhead">Important Links</h3>
+    <div class="links-row">
+      <a href="https://intranet.iiit.ac.in/offices/static/files/Monsoon_2026_Almanac_Final.pdf" target="_blank" rel="noopener">Monsoon 2026 Almanac</a>
+      <a href="https://intranet.iiit.ac.in/offices/static/files/Lecture_Timetable_M26-V3.pdf" target="_blank" rel="noopener">Lecture Timetable</a>
+      <a href="https://intranet.iiit.ac.in/offices/static/files/Non-UG1_Lab%26Tutorial_timetable_M26-V3.pdf" target="_blank" rel="noopener">Lab Timetable</a>
+      <a href="https://courses.iiit.ac.in/course/view.php?id=5840" target="_blank" rel="noopener">Courses Portal</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <a href="#home">↑ back to top</a>
+  <div id="txt" class="clock"></div>
+  <p class="fine">Software Engineering Research Center, <a href="https://iiit.ac.in" target="_blank" rel="noopener">IIIT Hyderabad</a></p>
+  <p class="fine">Course policy credits: <a href="https://faculty.iiit.ac.in/~raghu.reddy/Home.html" target="_blank" rel="noopener">Dr. Raghu Reddy</a> &amp; <a href="https://karthikvaidhyanathan.com/" target="_blank" rel="noopener">Dr. Karthik Vaidhyanathan</a></p>
+</footer>
+
+<script>
+function startTime() {
+  const today = new Date();
+  document.getElementById('txt').innerHTML = today.toString();
+  setTimeout(startTime, 1000);
+}
+startTime();
+</script>
+</body>
+</html>
